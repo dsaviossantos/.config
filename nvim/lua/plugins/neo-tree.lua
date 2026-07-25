@@ -1,8 +1,12 @@
 return {
   "nvim-neo-tree/neo-tree.nvim",
+  enabled = false,
   opts = {
-    visible = true,
-    show_hidden_count = true,
-    hide_dotfiles = false,
+    filesystem = {
+      filtered_items = {
+        hide_dotfiles = false,
+        show_hidden_count = true,
+      },
+    },
   },
 }
